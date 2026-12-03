@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Météo sur Mars</title>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Weather on Mars</h1>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="weather.html" aria-current="page">Météo</a>
+      <a href="photos.html">Photos</a>
+    </nav>
+  </header>
+
+  <main id="weather">
+    <form role="search">
+      <label for="city-search">Rechercher un sol ou une date</label>
+      <input id="city-search" type="search" placeholder="Search...">
+    </form>
+
+    <section>
+      <h2>Aujourd'hui</h2>
+
+      <article>
+        <p>En direct</p>
+        <h3>Sol <span id="sol">259</span></h3>
+        <p id="mars-date">Aujourd'hui · 25 Août</p>
+        <p id="average-temperature">50°C</p>
+        <p id="temperature-range">↓ 30°C · ↑ 60°C</p>
+
+        <p>Pression atmosphérique: <span id="pressure">700,5 Pa</span></p>
+        <p>Vent: <span id="wind">N-N-E · 5,6 m/s</span></p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Prochains jours</h2>
+      <p>Explorez les sols précédents disponibles dans les données publiques de la NASA.</p>
+
+      <div id="forecast-grid">
+        <article>
+          <h3>Sol 258</h3>
+          <p>24 Août</p>
+          <p>50°C</p>
+        </article>
+        <article>
+          <h3>Sol 258</h3>
+          <p>24 Août</p>
+          <p>50°C</p>
+        </article>
+        <article>
+          <h3>Sol 258</h3>
+          <p>24 Août</p>
+          <p>50°C</p>
+        </article>
+        <article>
+          <h3>Sol 258</h3>
+          <p>24 Août</p>
+          <p>50°C</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Crédits: données météorologiques NASA InSight.</p>
+  </footer>
+</body>
+</html>
